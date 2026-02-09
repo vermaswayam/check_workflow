@@ -47,15 +47,7 @@ jobs:
                 const lastUpdated = new Date(issue.updated_at);
                 const diffDays = (now - lastUpdated) / (1000 * 60 * 60 * 24);
 
-              
-                # if (diffDays >= 0.00 && diffDays < 100.00) {
-                #   await github.rest.issues.createComment({
-                #     ...context.repo,
-                #     issue_number: issue.number,
-                #     body: " **Reminder:** This **good first issue** has been inactive for nearly **12 days**.\n\nPlease post an update or open a PR within **3 days**, otherwise it will be unassigned automatically."
-                #   });
-                #   continue;
-                # }
+
 
                
                 if (diffDays >= 0) {
